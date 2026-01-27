@@ -16,8 +16,8 @@ I’m a **Full-Stack / Product Engineer** with hands-on experience building web 
 - Automation workflows to reduce manual operations
 
 ### Selected projects
-- **[Project Name]** – PHP backend + Flutter frontend (production-style app)
-- **[Project Name]** – Real-time web application (JavaScript)
-- **[Project Name]** – Internal dashboard / automation system
+- **[Academity_App]** – PHP backend + Flutter frontend (production-style app)
+- **[Social-Netowrk]** – Real-time web application (JavaScript) (Coming Soon)
+- **[Motion_MVP]** – Internal dashboard / automation system
 
 > I enjoy working across the stack and contributing to fast-moving teams and contract projects.
