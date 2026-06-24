@@ -1,23 +1,19 @@
+# Hi there 👋, I'm Mahmood Sharif
 
-## Hey, I’m Mahmood 👋
+**Software Engineer & Tech Entrepreneur**
 
-I’m a **Full-Stack / Product Engineer** with hands-on experience building web and mobile applications, internal dashboards, and automation systems.
+### 🛠️ Tech Stack & Skills
+* **Languages & Frameworks:** JavaScript, Node.js, React, Go, Dart (Flutter)
+* **Architecture & Tools:** Git, SQL, systems automation, scheduled jobs, etc.
 
-### What I work with
-- **Frontend:** JavaScript, React, Flutter
-- **Backend:** Node.js, PHP
-- **Databases:** PostgreSQL, MySQL
-- **Systems:** REST APIs, authentication, scheduled jobs
-- **Tools:** Git, Linux
+### 🚀 Experience Highlights
+* **Motion (2025-2026):** Built full-stack internal systems, automated billing, and admin dashboards for operational workflows.
+* **Academity (2022-2024):** Co-founded and developed a digital academy management platform (including frontend and backend).
 
-### What I’ve built
-- Subscription and payment-related systems with admin dashboards
-- Web and mobile apps from concept to production
-- Automation workflows to reduce manual operations
+### 🎓 Education & Training
+* **Bachelor of Information & Communication Technology** - Bahrain Polytechnic
+* **Training:** Multiple Tamkeen programs (Reboot01, RAISE, Riyada, and Mashroo3i)
 
-### Selected projects
-- **[Academity_App]** – PHP backend + Flutter frontend (production-style app)
-- **[Social-Netowrk]** – Real-time web application (JavaScript) (Coming Soon)
-- **[Motion_MVP]** – Internal dashboard / automation system
-
-> Obsession is the fastest path to mastery.
+### 📫 Let's Connect
+* 📧 **Email:** me@mahmood.codes
+* 🌐 **Website:** [mahmood.codes](https://mahmood.codes/)
